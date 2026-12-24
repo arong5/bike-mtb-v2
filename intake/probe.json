@@ -1,0 +1,11 @@
+{
+  "path": "C:\\Users\\admin\\Documents\\deepseek-harness\\default-workspace\\bike-mtb-v2\\reference\\bike-reference.png",
+  "type": "png",
+  "bytes": 331014,
+  "width": 1234,
+  "height": 680,
+  "aspectRatio": 1.8147058823529412,
+  "technicalSuitability": "pass",
+  "warnings": [],
+  "note": "This is only technical image probing. Semantic object suitability still requires visual inspection."
+}

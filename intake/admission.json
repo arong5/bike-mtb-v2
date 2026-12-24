@@ -1,0 +1,14 @@
+{
+  "admitted": true,
+  "reasons": [],
+  "provenance": {
+    "viewpoint": "reference",
+    "sourcePath": "C:\\Users\\admin\\Documents\\deepseek-harness\\default-workspace\\bike-mtb-v2\\reference\\bike-reference.png",
+    "width": 1234,
+    "height": 680,
+    "foregroundCoverage": 0.2842,
+    "largestComponentFraction": 0.9985,
+    "pHash": 12390120260310834730,
+    "duplicateOfHash": null
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "iou": 0.5802,
+  "referenceForegroundPx": 233159,
+  "renderForegroundPx": 224582,
+  "referenceOnlyPx": 65084,
+  "renderOnlyPx": 56507,
+  "bands": [
+    {
+      "band": 0,
+      "y": [
+        0,
+        113
+      ],
+      "refOnly": 5522,
+      "renderOnly": 2545
+    },
+    {
+      "band": 1,
+      "y": [
+        113,
+        226
+      ],
+      "refOnly": 9434,
+      "renderOnly": 9826
+    },
+    {
+      "band": 2,
+      "y": [
+        226,
+        340
+      ],
+      "refOnly": 12598,
+      "renderOnly": 13591
+    },
+    {
+      "band": 3,
+      "y": [
+        340,
+        453
+      ],
+      "refOnly": 16420,
+      "renderOnly": 13910
+    },
+    {
+      "band": 4,
+      "y": [
+        453,
+        566
+      ],
+      "refOnly": 17043,
+      "renderOnly": 12698
+    },
+    {
+      "band": 5,
+      "y": [
+        566,
+        680
+      ],
+      "refOnly": 4067,
+      "renderOnly": 3937
+    }
+  ],
+  "diffImage": "intake/silhouette-diff.png"
+}

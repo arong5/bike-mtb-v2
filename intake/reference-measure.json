@@ -1,0 +1,58 @@
+{
+  "source": "C:\\Users\\admin\\Documents\\deepseek-harness\\default-workspace\\bike-mtb-v2\\reference\\source-screenshot.jpg",
+  "sourceSize": [
+    1272,
+    2800
+  ],
+  "contentBand": [
+    736,
+    2007
+  ],
+  "bikeBBox": [
+    28,
+    1047,
+    1234,
+    1699
+  ],
+  "crop": [
+    14,
+    1033,
+    1248,
+    1713
+  ],
+  "output": "C:\\Users\\admin\\Documents\\deepseek-harness\\default-workspace\\bike-mtb-v2\\reference\\bike-reference.png",
+  "wheelOuterMm": 736.3,
+  "scalePxPerMm": 0.6466173086988501,
+  "leftWheel": {
+    "cx": 258.3760082518214,
+    "cy": 426.07982140797844,
+    "r": 237.24318457791006,
+    "edgeResidualPx": 1.4574934558089356,
+    "samples": 881,
+    "inlierFraction": 0.6118055555555556
+  },
+  "rightWheel": {
+    "cx": 976.3391128285091,
+    "cy": 424.5248678845853,
+    "r": 238.86113981705324,
+    "edgeResidualPx": 1.4310132372153255,
+    "samples": 682,
+    "inlierFraction": 0.4736111111111111
+  },
+  "groundY": 663.3545068437636,
+  "wheelbaseMm": 1110.3369719895102,
+  "frontAxleHigherThanRearMm": 2.4047508510436644,
+  "imageToWorld": {
+    "note": "world mm; z forward from rear axle, y up from the axle x-axis",
+    "z_mm_from_px": "z = (px - 258.376) / 0.646617",
+    "y_mm_from_px": "y = (426.080 - py) / 0.646617"
+  },
+  "rearAxleWorldMm": [
+    0.0,
+    0.0
+  ],
+  "frontAxleWorldMm": [
+    1110.3369719895102,
+    2.4047508510436644
+  ]
+}

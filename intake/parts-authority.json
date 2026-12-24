@@ -1,0 +1,1034 @@
+{
+  "stats": {
+    "partCount": 54,
+    "meshCount": 162,
+    "triangleCount": 84538
+  },
+  "dimensions": {
+    "wheelbase": 1110,
+    "wheelDiameter": 736.3,
+    "stack": 609,
+    "reach": 422,
+    "headAngleDeg": 67,
+    "seatAngleDeg": 72.25532837494306,
+    "chainstay": 450.0732412619084
+  },
+  "sockets": {
+    "frontAxle": [
+      0,
+      368.15,
+      1110
+    ],
+    "rearAxle": [
+      0,
+      368.15,
+      0
+    ],
+    "bottomBracket": [
+      0,
+      325,
+      448
+    ],
+    "barCenter": [
+      0,
+      976,
+      934
+    ],
+    "saddleTop": [
+      0,
+      992,
+      258
+    ],
+    "headTubeTop": [
+      0,
+      934,
+      870
+    ]
+  },
+  "bounds": {
+    "min": [
+      -383.04812818291055,
+      1.1999877929687273,
+      -366.95001220703125
+    ],
+    "max": [
+      389.82174636715615,
+      1012.1124871203546,
+      1476.9500122070312
+    ]
+  },
+  "parts": [
+    {
+      "name": "top-tube",
+      "label": "上管 / Top tube",
+      "group": "frame",
+      "desc": "锥形椭圆截面铝合金上管，自座管簇向头管上扬 13°。表面为炭灰到银白的渐变涂装，靠头管端有一道红色饰带。",
+      "material": "paint-frame-gradient",
+      "triangleCount": 4656,
+      "size": [
+        50.66666793823242,
+        163.94189453125,
+        578.6458740234375
+      ],
+      "center": [
+        0,
+        788.0391235351562,
+        610.6500244140625
+      ]
+    },
+    {
+      "name": "down-tube",
+      "label": "下管 / Down tube",
+      "group": "frame",
+      "desc": "最大的一根管件，前端 60×80 截面收细到五通 52×68；银白涂装为主，靠头管一端转入炭灰。",
+      "material": "paint-frame-gradient",
+      "triangleCount": 2132,
+      "size": [
+        78.52326965332031,
+        532.7838134765625,
+        449.3149719238281
+      ],
+      "center": [
+        0,
+        592.2490844726562,
+        679.1094818115234
+      ]
+    },
+    {
+      "name": "seat-tube",
+      "label": "座管 / Seat tube",
+      "group": "frame",
+      "desc": "72.3° 座管，下端为五通套管，上端装座管夹。",
+      "material": "paint-frame-gradient",
+      "triangleCount": 1364,
+      "size": [
+        38.60303497314453,
+        408.7637023925781,
+        175.39544677734375
+      ],
+      "center": [
+        0,
+        544.1427459716797,
+        384.9996337890625
+      ]
+    },
+    {
+      "name": "head-tube",
+      "label": "头管 / Head tube",
+      "group": "frame",
+      "desc": "67° 锥形头管（下 44mm / 上 39mm），两端压入碗组。",
+      "material": "paint-frame-gradient",
+      "triangleCount": 104,
+      "size": [
+        56.99861145019531,
+        129.4937744140625,
+        94.5614013671875
+      ],
+      "center": [
+        0,
+        882.5845947265625,
+        893.6690673828125
+      ]
+    },
+    {
+      "name": "chainstay-l",
+      "label": "后下叉 / Chainstay (左)",
+      "group": "frame",
+      "desc": "五通到后勾爪的锥形后下叉，向外弓起以避开牙盘与轮胎。",
+      "material": "paint-frame-gradient",
+      "triangleCount": 972,
+      "size": [
+        55.50718116760254,
+        61.08837890625,
+        458.80908966064453
+      ],
+      "center": [
+        45.08122539520264,
+        346.5811767578125,
+        214.57888412475586
+      ]
+    },
+    {
+      "name": "seatstay-l",
+      "label": "后上叉 / Seatstay (左)",
+      "group": "frame",
+      "desc": "座管簇到后勾爪的细后上叉。",
+      "material": "paint-frame-gradient",
+      "triangleCount": 800,
+      "size": [
+        61.02827453613281,
+        356.18450927734375,
+        345.10063648223877
+      ],
+      "center": [
+        39.86400604248047,
+        547.6176452636719,
+        158.01318883895874
+      ]
+    },
+    {
+      "name": "chainstay-r",
+      "label": "后下叉 / Chainstay (右)",
+      "group": "frame",
+      "desc": "五通到后勾爪的锥形后下叉，向外弓起以避开牙盘与轮胎。",
+      "material": "paint-frame-gradient",
+      "triangleCount": 972,
+      "size": [
+        55.50718116760254,
+        61.08837890625,
+        458.80908966064453
+      ],
+      "center": [
+        -45.08122539520264,
+        346.5811767578125,
+        214.57888412475586
+      ]
+    },
+    {
+      "name": "seatstay-r",
+      "label": "后上叉 / Seatstay (右)",
+      "group": "frame",
+      "desc": "座管簇到后勾爪的细后上叉。",
+      "material": "paint-frame-gradient",
+      "triangleCount": 800,
+      "size": [
+        61.02827453613281,
+        356.18450927734375,
+        345.10063648223877
+      ],
+      "center": [
+        -39.86400604248047,
+        547.6176452636719,
+        158.01318883895874
+      ]
+    },
+    {
+      "name": "bottom-bracket-shell",
+      "label": "五通 / Bottom bracket shell",
+      "group": "frame",
+      "desc": "73mm 五通套管，两端为螺纹式中轴轴承碗。",
+      "material": "paint-frame-gradient",
+      "triangleCount": 384,
+      "size": [
+        83.5,
+        50,
+        50
+      ],
+      "center": [
+        2.25,
+        325,
+        448
+      ]
+    },
+    {
+      "name": "dropout-l",
+      "label": "后勾爪 / Rear dropout (左)",
+      "group": "frame",
+      "desc": "锻造后勾爪，带 12mm 桶轴穿孔。",
+      "material": "paint-frame-gradient",
+      "triangleCount": 140,
+      "size": [
+        12,
+        58.59783935546875,
+        52.52176856994629
+      ],
+      "center": [
+        62,
+        360.1513103485107,
+        -11.008278846740723
+      ]
+    },
+    {
+      "name": "dropout-r",
+      "label": "后勾爪 / Rear dropout (右)",
+      "group": "frame",
+      "desc": "锻造后勾爪，带 12mm 桶轴穿孔与变速器吊耳。",
+      "material": "paint-frame-gradient",
+      "triangleCount": 196,
+      "size": [
+        18.299999952316284,
+        62.29141807556152,
+        52.52176856994629
+      ],
+      "center": [
+        -65.14999997615814,
+        358.30452098846433,
+        -11.008278846740723
+      ]
+    },
+    {
+      "name": "headset",
+      "label": "碗组 + 垫圈 / Headset",
+      "group": "frame",
+      "desc": "上下碗组轴承、2 只垫圈与顶盖，全部套在竖管轴线上。",
+      "material": "metal-anodized-black",
+      "triangleCount": 840,
+      "size": [
+        65.59020268909588,
+        201.47946887573244,
+        128.4685997416201
+      ],
+      "center": [
+        0,
+        911.3727526824883,
+        882.9932598815001
+      ]
+    },
+    {
+      "name": "seat-clamp",
+      "label": "座管夹 / Seat clamp",
+      "group": "frame",
+      "desc": "34.9mm 座管夹，带快拆扳手。",
+      "material": "metal-anodized-black",
+      "triangleCount": 108,
+      "size": [
+        39.70835494995117,
+        25.52496714494191,
+        54.581913033712965
+      ],
+      "center": [
+        0,
+        737,
+        320.70904348314355
+      ]
+    },
+    {
+      "name": "bottle-bosses",
+      "label": "水壶架螺栓座 / Bottle bosses",
+      "group": "frame",
+      "desc": "下管上的两只水壶架螺纹座，是照片中可见的小凸点。",
+      "material": "metal-anodized-black",
+      "triangleCount": 96,
+      "size": [
+        8.399999618530273,
+        133.19999961853028,
+        113.4799999999999
+      ],
+      "center": [
+        0,
+        530.2,
+        667.9200000000001
+      ]
+    },
+    {
+      "name": "weld-beads",
+      "label": "焊缝 / Weld beads",
+      "group": "frame",
+      "desc": "头管、五通、座管簇三处的焊道，近景可见的环形凸起。",
+      "material": "paint-frame-gradient",
+      "triangleCount": 1056,
+      "size": [
+        64.19999694824219,
+        526.489708393962,
+        463.67126055242335
+      ],
+      "center": [
+        0,
+        589.6179230986928,
+        653.2509860899874
+      ]
+    },
+    {
+      "name": "fork-crown",
+      "label": "前叉肩盖 / Fork crown",
+      "group": "fork",
+      "desc": "锻造叉肩，两侧压入 35mm 内管，顶部为气压气室盖与回弹旋钮。",
+      "material": "metal-anodized-black",
+      "triangleCount": 556,
+      "size": [
+        60,
+        55.03112983703613,
+        149.70037841796875
+      ],
+      "center": [
+        0,
+        829.4844350814819,
+        938
+      ]
+    },
+    {
+      "name": "fork-steerer",
+      "label": "前叉竖管 / Steerer",
+      "group": "fork",
+      "desc": "1-1/8 到 1.5 锥形竖管，贯穿头管并连接把立。",
+      "material": "metal-anodized-black",
+      "triangleCount": 40,
+      "size": [
+        34.400001525878906,
+        185.80194091796875,
+        102.9324951171875
+      ],
+      "center": [
+        0,
+        913.2686462402344,
+        879.70361328125
+      ]
+    },
+    {
+      "name": "fork-stanchion-r",
+      "label": "前叉内管 / Stanchion (右)",
+      "group": "fork",
+      "desc": "35mm 镀铬内管，在尘封上方外露约 150mm。",
+      "material": "metal-chrome",
+      "triangleCount": 40,
+      "size": [
+        35,
+        190.15313720703125,
+        99.0439453125
+      ],
+      "center": [
+        -47,
+        717.0289001464844,
+        980.12158203125
+      ]
+    },
+    {
+      "name": "fork-lower-r",
+      "label": "前叉下管 / Lower leg (右)",
+      "group": "fork",
+      "desc": "锻造下管，带 15mm 桶轴勾爪与刹车线导向。",
+      "material": "metal-anodized-black",
+      "triangleCount": 196,
+      "size": [
+        47.51142883300781,
+        256.5495387435308,
+        127.02683484159172
+      ],
+      "center": [
+        -47,
+        483.42476937176536,
+        1067.1042583604542
+      ]
+    },
+    {
+      "name": "fork-stanchion-l",
+      "label": "前叉内管 / Stanchion (左)",
+      "group": "fork",
+      "desc": "35mm 镀铬内管，在尘封上方外露约 150mm。",
+      "material": "metal-chrome",
+      "triangleCount": 40,
+      "size": [
+        35,
+        190.15313720703125,
+        99.0439453125
+      ],
+      "center": [
+        47,
+        717.0289001464844,
+        980.12158203125
+      ]
+    },
+    {
+      "name": "fork-lower-l",
+      "label": "前叉下管 / Lower leg (左)",
+      "group": "fork",
+      "desc": "锻造下管，带 15mm 桶轴勾爪与刹车线导向。",
+      "material": "metal-anodized-black",
+      "triangleCount": 196,
+      "size": [
+        47.51142883300781,
+        256.5495387435308,
+        127.02683484159172
+      ],
+      "center": [
+        47,
+        483.42476937176536,
+        1067.1042583604542
+      ]
+    },
+    {
+      "name": "fork-arch",
+      "label": "叉桥 / Fork arch",
+      "group": "fork",
+      "desc": "连接左右下管的叉桥，前刹油管从此处穿过。",
+      "material": "metal-anodized-black",
+      "triangleCount": 672,
+      "size": [
+        130.62796020507812,
+        36.82354736328125,
+        34.5225830078125
+      ],
+      "center": [
+        0,
+        577.3949890136719,
+        1034.6683959960938
+      ]
+    },
+    {
+      "name": "front-axle",
+      "label": "前桶轴 / Front thru-axle",
+      "group": "fork",
+      "desc": "15×110mm 桶轴，右侧带快拆扳手。",
+      "material": "metal-alloy",
+      "triangleCount": 116,
+      "size": [
+        112.69999980926514,
+        37.586058139801025,
+        16.774471759796143
+      ],
+      "center": [
+        -5.349999904632568,
+        356.74302926063535,
+        1110.887235879898
+      ]
+    },
+    {
+      "name": "front-tyre",
+      "label": "前轮 外胎 / Tyre",
+      "group": "wheel",
+      "desc": "29×2.25 越野外胎：圆弧胎冠、双排错位低齿块与胎肩齿，胎侧有极细的模具线。",
+      "material": "rubber-tyre",
+      "triangleCount": 4368,
+      "size": [
+        55,
+        733.9000244140625,
+        733.9000244140625
+      ],
+      "center": [
+        0,
+        368.15,
+        1110
+      ]
+    },
+    {
+      "name": "front-rim",
+      "label": "前轮 车圈 / Rim",
+      "group": "wheel",
+      "desc": "30mm 内宽铝合金车圈，24mm 深，无刹车边（碟刹专用），圈内可见条帽。",
+      "material": "metal-rim-black",
+      "triangleCount": 2688,
+      "size": [
+        30,
+        624,
+        624
+      ],
+      "center": [
+        0,
+        368.15,
+        1110
+      ]
+    },
+    {
+      "name": "front-hub",
+      "label": "前轮 花鼓 / Hub",
+      "group": "wheel",
+      "desc": "15×110 前花鼓，六孔碟刹座。",
+      "material": "metal-anodized-black",
+      "triangleCount": 680,
+      "size": [
+        122,
+        60,
+        60
+      ],
+      "center": [
+        0,
+        368.15,
+        1110
+      ]
+    },
+    {
+      "name": "front-spokes",
+      "label": "前轮 辐条 / Spokes",
+      "group": "wheel",
+      "desc": "32 根 3 交叉编织的细不锈钢辐条 + 铜条帽，轮组的视觉密度全靠它们。",
+      "material": "metal-steel",
+      "triangleCount": 1536,
+      "size": [
+        88.65936329324086,
+        606.4608727177665,
+        606.4550106446918
+      ],
+      "center": [
+        0.042968254236260606,
+        368.15,
+        1110.0100655988906
+      ]
+    },
+    {
+      "name": "front-rotor",
+      "label": "前轮 碟片 / 180mm 前碟",
+      "group": "brake",
+      "desc": "六孔浮动碟片，带散热开槽与六爪蜘蛛座；银色是照片里最亮的小面积高光。",
+      "material": "metal-steel",
+      "triangleCount": 2156,
+      "size": [
+        3.75,
+        180.71347045898438,
+        180.71347045898438
+      ],
+      "center": [
+        49.375,
+        368.15,
+        1110
+      ]
+    },
+    {
+      "name": "front-valve",
+      "label": "前轮 气嘴 / Valve",
+      "group": "wheel",
+      "desc": "美式气嘴与气嘴帽。",
+      "material": "metal-alloy",
+      "triangleCount": 80,
+      "size": [
+        5.896550178527832,
+        25.405383654425464,
+        14.141467548333367
+      ],
+      "center": [
+        0,
+        634.5007148946913,
+        1210.4559935726825
+      ]
+    },
+    {
+      "name": "rear-tyre",
+      "label": "后轮 外胎 / Tyre",
+      "group": "wheel",
+      "desc": "29×2.25 越野外胎：圆弧胎冠、双排错位低齿块与胎肩齿，胎侧有极细的模具线。",
+      "material": "rubber-tyre",
+      "triangleCount": 4368,
+      "size": [
+        55,
+        733.9000244140625,
+        733.9000244140625
+      ],
+      "center": [
+        0,
+        368.15,
+        0
+      ]
+    },
+    {
+      "name": "rear-rim",
+      "label": "后轮 车圈 / Rim",
+      "group": "wheel",
+      "desc": "30mm 内宽铝合金车圈，24mm 深，无刹车边（碟刹专用），圈内可见条帽。",
+      "material": "metal-rim-black",
+      "triangleCount": 2688,
+      "size": [
+        30,
+        624,
+        624
+      ],
+      "center": [
+        0,
+        368.15,
+        0
+      ]
+    },
+    {
+      "name": "rear-hub",
+      "label": "后轮 花鼓 / Hub",
+      "group": "wheel",
+      "desc": "12×148 后花鼓，六孔碟刹座 + 11 速塔基。",
+      "material": "metal-anodized-black",
+      "triangleCount": 888,
+      "size": [
+        167,
+        64,
+        64
+      ],
+      "center": [
+        -3.5,
+        368.15,
+        0
+      ]
+    },
+    {
+      "name": "rear-spokes",
+      "label": "后轮 辐条 / Spokes",
+      "group": "wheel",
+      "desc": "32 根 3 交叉编织的细不锈钢辐条 + 铜条帽，轮组的视觉密度全靠它们。",
+      "material": "metal-steel",
+      "triangleCount": 1536,
+      "size": [
+        126.71625131715314,
+        606.5852279840012,
+        606.5697116250766
+      ],
+      "center": [
+        -0.0006293406383583999,
+        368.15,
+        0.02731412030203728
+      ]
+    },
+    {
+      "name": "rear-rotor",
+      "label": "后轮 碟片 / 160mm 后碟",
+      "group": "brake",
+      "desc": "六孔浮动碟片，带散热开槽与六爪蜘蛛座；银色是照片里最亮的小面积高光。",
+      "material": "metal-steel",
+      "triangleCount": 2156,
+      "size": [
+        3.75,
+        160.71463012695312,
+        160.71463012695312
+      ],
+      "center": [
+        68.375,
+        368.15,
+        0
+      ]
+    },
+    {
+      "name": "rear-valve",
+      "label": "后轮 气嘴 / Valve",
+      "group": "wheel",
+      "desc": "美式气嘴与气嘴帽。",
+      "material": "metal-alloy",
+      "triangleCount": 80,
+      "size": [
+        5.896550178527832,
+        25.405383654425464,
+        14.141467548333324
+      ],
+      "center": [
+        0,
+        634.5007148946913,
+        100.45599357268259
+      ]
+    },
+    {
+      "name": "crankset",
+      "label": "牙盘 / Crankset",
+      "group": "drivetrain",
+      "desc": "34T 单盘 + 四爪盘爪 + 铝合金中空曲柄；右侧曲柄朝前上方约 9°，与照片一致。",
+      "material": "metal-alloy",
+      "triangleCount": 3802,
+      "size": [
+        167.7737274169922,
+        144.39759826660156,
+        350.017578125
+      ],
+      "center": [
+        -1.1131362915039062,
+        325,
+        448
+      ]
+    },
+    {
+      "name": "pedal-drive",
+      "label": "脚踏 / Pedal (右)",
+      "group": "drivetrain",
+      "desc": "薄型平台脚踏，两侧带防滑钉。",
+      "material": "metal-anodized-black",
+      "triangleCount": 116,
+      "size": [
+        39.39999961853029,
+        44.88470547570364,
+        108.29885422844836
+      ],
+      "center": [
+        -74.69999980926514,
+        352.3760313820404,
+        620.8454596041491
+      ]
+    },
+    {
+      "name": "pedal-non-drive",
+      "label": "脚踏 / Pedal (左)",
+      "group": "drivetrain",
+      "desc": "薄型平台脚踏，两侧带防滑钉。",
+      "material": "metal-anodized-black",
+      "triangleCount": 116,
+      "size": [
+        39.39999961853029,
+        44.88470547570353,
+        108.29885422844848
+      ],
+      "center": [
+        74.69999980926514,
+        297.62396861795963,
+        275.15454039585086
+      ]
+    },
+    {
+      "name": "cassette",
+      "label": "飞轮 / Cassette",
+      "group": "drivetrain",
+      "desc": "11–42T 十一速飞轮，每片独立齿形，间距 4mm，靠内侧为最大片。",
+      "material": "metal-steel",
+      "triangleCount": 20004,
+      "size": [
+        48.25,
+        175.6059112548828,
+        175.32830810546875
+      ],
+      "center": [
+        -49.875,
+        368.15,
+        0
+      ]
+    },
+    {
+      "name": "derailleur",
+      "label": "后拨 / Rear derailleur",
+      "group": "drivetrain",
+      "desc": "11 速双导轮后拨：平行四边形主体、上下导轮、张力弹簧与线管微调钮。",
+      "material": "metal-anodized-black",
+      "triangleCount": 444,
+      "size": [
+        29.59999990463257,
+        118.86998844146729,
+        89.1557559967041
+      ],
+      "center": [
+        -74.20000004768372,
+        284.3523144721985,
+        -12.57787799835205
+      ]
+    },
+    {
+      "name": "chain",
+      "label": "链条 / Chain",
+      "group": "drivetrain",
+      "desc": "逐节建模的 11 速链条：绕牙盘、飞轮与两只导轮闭合，链节与滚子按 12.7mm 节距排布。",
+      "material": "metal-steel",
+      "triangleCount": 6328,
+      "size": [
+        12.59999704360962,
+        197.51682604223114,
+        545.6394264992018
+      ],
+      "center": [
+        -52,
+        316.8047285671729,
+        253.17730567316073
+      ]
+    },
+    {
+      "name": "front-caliper",
+      "label": "前刹车卡钳 / Front caliper",
+      "group": "brake",
+      "desc": "两活塞液压卡钳，后置安装于前叉下管，夹持 180mm 碟片。",
+      "material": "metal-anodized-black",
+      "triangleCount": 328,
+      "size": [
+        57,
+        78.9752993924908,
+        74.08032777824337
+      ],
+      "center": [
+        63,
+        296.9150137320754,
+        1077.9240312344032
+      ]
+    },
+    {
+      "name": "rear-caliper",
+      "label": "后刹车卡钳 / Rear caliper",
+      "group": "brake",
+      "desc": "两活塞液压卡钳，安装在座叉/后下叉交界内侧，夹持 160mm 碟片。",
+      "material": "metal-anodized-black",
+      "triangleCount": 328,
+      "size": [
+        57,
+        79.97289563572213,
+        75.78848947323422
+      ],
+      "center": [
+        78,
+        306.6575749530492,
+        30.06869444862198
+      ]
+    },
+    {
+      "name": "stem",
+      "label": "把立 / Stem",
+      "group": "cockpit",
+      "desc": "50mm 锻造把立，31.8mm 夹持，四螺栓面板。",
+      "material": "metal-anodized-black",
+      "triangleCount": 320,
+      "size": [
+        48,
+        48.12681122312415,
+        150.25505045904174
+      ],
+      "center": [
+        0,
+        980,
+        899.8724747704791
+      ]
+    },
+    {
+      "name": "handlebar",
+      "label": "车把 / Handlebar",
+      "group": "cockpit",
+      "desc": "760mm 平把，中段 31.8mm 渐变到 22.2mm，后掠 9°、上掠 5°。",
+      "material": "metal-anodized-black",
+      "triangleCount": 1956,
+      "size": [
+        772.8698745500667,
+        35.89044189453125,
+        89.63595292662103
+      ],
+      "center": [
+        3.386809092122803,
+        978.0453796386719,
+        904.8515181655957
+      ]
+    },
+    {
+      "name": "grip-l",
+      "label": "把套 / Grip (左)",
+      "group": "cockpit",
+      "desc": "135mm 锁环把套，两端各一道锁环，表面为细密立体防滑纹。",
+      "material": "rubber-grip",
+      "triangleCount": 2320,
+      "size": [
+        137.55474095696582,
+        47.33791636668195,
+        73.76383120969808
+      ],
+      "center": [
+        -313.8701333269505,
+        982.1658628568694,
+        889.0048228587841
+      ]
+    },
+    {
+      "name": "grip-r",
+      "label": "把套 / Grip (右)",
+      "group": "cockpit",
+      "desc": "135mm 锁环把套，两端各一道锁环，表面为细密立体防滑纹。",
+      "material": "rubber-grip",
+      "triangleCount": 2320,
+      "size": [
+        137.55474095696582,
+        47.33791636668195,
+        73.76383120969808
+      ],
+      "center": [
+        313.8701333269505,
+        982.1658628568694,
+        889.0048228587841
+      ]
+    },
+    {
+      "name": "brake-lever-l",
+      "label": "刹车手柄 / Brake lever (左)",
+      "group": "cockpit",
+      "desc": "液压刹车手柄：油壶本体、夹环与可调行程的刹把。",
+      "material": "metal-anodized-black",
+      "triangleCount": 164,
+      "size": [
+        53,
+        59.96691780554363,
+        68.61990356445312
+      ],
+      "center": [
+        -214,
+        980.4999313895532,
+        922.519772084554
+      ]
+    },
+    {
+      "name": "shifter-l",
+      "label": "指拨 / Shifter (左)",
+      "group": "cockpit",
+      "desc": "11 速指拨：主体、上/下拨杆、线管出口。",
+      "material": "metal-anodized-black",
+      "triangleCount": 88,
+      "size": [
+        24,
+        48.71299371693976,
+        54.41016998940256
+      ],
+      "center": [
+        -184,
+        967.2147896724583,
+        928.2227672956158
+      ]
+    },
+    {
+      "name": "brake-lever-r",
+      "label": "刹车手柄 / Brake lever (右)",
+      "group": "cockpit",
+      "desc": "液压刹车手柄：油壶本体、夹环与可调行程的刹把。",
+      "material": "metal-anodized-black",
+      "triangleCount": 164,
+      "size": [
+        53,
+        59.96691780554363,
+        68.61990356445312
+      ],
+      "center": [
+        214,
+        980.4999313895532,
+        922.519772084554
+      ]
+    },
+    {
+      "name": "shifter-r",
+      "label": "指拨 / Shifter (右)",
+      "group": "cockpit",
+      "desc": "11 速指拨：主体、上/下拨杆、线管出口。",
+      "material": "metal-anodized-black",
+      "triangleCount": 88,
+      "size": [
+        24,
+        48.71299371693976,
+        54.41016998940256
+      ],
+      "center": [
+        184,
+        967.2147896724583,
+        928.2227672956158
+      ]
+    },
+    {
+      "name": "brake-hoses",
+      "label": "刹车油管 / Brake hoses",
+      "group": "cockpit",
+      "desc": "前后刹车油管与后变速线管：从车把自然下垂，经头管与下管走线，是照片里最显眼的几条细黑曲线。",
+      "material": "rubber-hose",
+      "triangleCount": 1968,
+      "size": [
+        546.2582397460938,
+        664.7290954589844,
+        1036.2514095306396
+      ],
+      "center": [
+        -0.70391845703125,
+        648.7895660400391,
+        547.7262239456177
+      ]
+    },
+    {
+      "name": "seatpost",
+      "label": "座管 / Seatpost",
+      "group": "saddle",
+      "desc": "31.6mm 座管，双螺栓座管头，露出约 250mm。",
+      "material": "metal-anodized-black",
+      "triangleCount": 196,
+      "size": [
+        38.00000000000001,
+        297.29632568359375,
+        116.18391418457031
+      ],
+      "center": [
+        0,
+        845.3518371582031,
+        285.0999984741211
+      ]
+    },
+    {
+      "name": "saddle",
+      "label": "车座 / Saddle",
+      "group": "saddle",
+      "desc": "268×142mm MTB 车座：后部宽阔带弧度、前部收窄，黑色合成面皮，可见缝线与下缘包边。",
+      "material": "upholstery-saddle",
+      "triangleCount": 3788,
+      "size": [
+        70.53845977783203,
+        50.30523681640625,
+        271.87286376953125
+      ],
+      "center": [
+        0,
+        969.8438415527344,
+        256.6092834472656
+      ]
+    }
+  ]
+}
